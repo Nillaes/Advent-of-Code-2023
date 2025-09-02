@@ -1,0 +1,1 @@
+currentCell.connectedNodes

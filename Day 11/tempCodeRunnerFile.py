@@ -1,0 +1,1 @@
+totalDist/2
